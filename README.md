@@ -23,17 +23,18 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-11-28
+## 🔥 Latest edition — 2026-11-29
 
-> Theme: *Agents on both sides of the wire*
+> Theme: *Slimmer, boxed-in, local agents*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Cacti 4HTTP2ROOT** | Unpatched stored SQLi in Cacti 1.2.31 that leads to OS command execution via guest access | Disclosed Nov 26 with no advisory, patch or CVE yet. One firm reports probing on its honeypots; others say in-the-wild use is unconfirmed. Guest is off by default, so check yours |
-| **Xalgorix** | Open-source AI pentester: an agent runs the test, a separate verifier re-exploits every finding | The "prove it before you report it" rule targets AI scanners' false-positive problem. Claims are the project's own; no independent benchmark found |
-| **Cloudflare AI Search public endpoints** | Per-domain search endpoint for agents exposing /mcp, /search and /chat/completions | A "Search for Agents" toggle reportedly landed Nov 25. Gotcha: with Access on a custom domain, disable the default hostname or it stays open |
+| **Gemini API Tool Retrieval** | Preview feature: mark tools `defer_loading` and the API fetches full schemas only for tools a task needs | Targets token bloat and tool-picking drift in agents with big tool lists. Interactions API only, Gemini 3.6+, no GA date; savings figures in circulation are not Google's |
+| **AWS Nitro Sandboxes** | Lightweight child VMs with their own kernel for EKS pods, ECS tasks or EC2 workloads | Launched Nov 9 with agents that run untrusted code as a stated use case. No independent benchmarks yet; attestation checks are yours to set up |
+| **MachineAuth** | Self-hosted OAuth 2.0 server that issues short-lived JWTs to agents via client credentials | Replaces shared long-lived API keys. The Show HN title says "Google login", but it is machine-to-machine auth. Early project; read the code first |
+| **Nvidia RTX Spark desktops** | Compact ASUS, Dell and MSI PCs with up to 128GB unified memory for local models | On sale since Nov 18 for running agents locally. Prices differ by source and Windows-on-Arm app compatibility varies |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-11-28.md">archive/2026-11-28.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-11-29.md">archive/2026-11-29.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

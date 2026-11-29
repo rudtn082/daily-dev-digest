@@ -21,17 +21,18 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-11-28
+## 今天 — 2026-11-29
 
-线路两端都是智能体。
+更精简、更隔离、跑在本地的智能体。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **Cacti 4HTTP2ROOT** | Cacti 1.2.31 中未修复的存储型 SQL 注入,可经访客访问一路到操作系统命令执行 | 11 月 26 日披露,目前无公告、补丁或 CVE。一家厂商称在蜜罐上看到尝试,其他报道称实际利用尚未确认。访客默认关闭,建议自查 |
-| **Xalgorix** | 开源 AI 渗透测试工具:智能体负责测试,独立验证器对每个发现重新利用 | "证明了才上报"的规则直指 AI 扫描器的误报问题。说法均出自项目自述,未找到独立基准测试 |
-| **Cloudflare AI Search 公共端点** | 按域名开放 /mcp、/search、/chat/completions 的智能体搜索端点 | 据报道 "Search for Agents" 开关 11 月 25 日上线。注意:自定义域名套了 Access 后,若不关闭默认主机名,它仍然对外开放 |
+| **Gemini API Tool Retrieval** | 预览功能:给工具加上 `defer_loading`,API 只为当前任务需要的工具获取完整 schema | 针对工具众多的智能体的 token 浪费和选工具准确率下降。仅限 Interactions API,需 Gemini 3.6 及以上,尚无 GA 时间。外面流传的节省数字并非 Google 官方数据 |
+| **AWS Nitro Sandboxes** | 为 EKS Pod、ECS 任务或 EC2 工作负载提供带独立内核的轻量子虚拟机 | 11 月 9 日发布,明确把运行不可信代码的智能体作为用途。暂无独立基准测试,证明(attestation)校验需自行配置 |
+| **MachineAuth** | 自托管 OAuth 2.0 服务器,通过客户端凭据流向智能体签发短期 JWT | 用来取代长期共享的 API 密钥。Show HN 标题写的是"Google login",实际是机器对机器认证。项目尚早,先读代码再用 |
+| **Nvidia RTX Spark 台式机** | ASUS、Dell、MSI 的紧凑型 PC,最高 128GB 统一内存,面向本地模型 | 11 月 18 日开售,用于在本地运行智能体。各来源报价不一,Windows on Arm 的应用兼容性也参差不齐 |
 
-<sub>今日来源见 <a href="../archive/2026-11-28.md">archive/2026-11-28.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-11-29.md">archive/2026-11-29.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---
