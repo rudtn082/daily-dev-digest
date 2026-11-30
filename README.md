@@ -23,18 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-11-29
+## 🔥 Latest edition — 2026-11-30
 
-> Theme: *Slimmer, boxed-in, local agents*
+> Theme: *Patch the control plane, then plug Gemini into your agent*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Gemini API Tool Retrieval** | Preview feature: mark tools `defer_loading` and the API fetches full schemas only for tools a task needs | Targets token bloat and tool-picking drift in agents with big tool lists. Interactions API only, Gemini 3.6+, no GA date; savings figures in circulation are not Google's |
-| **AWS Nitro Sandboxes** | Lightweight child VMs with their own kernel for EKS pods, ECS tasks or EC2 workloads | Launched Nov 9 with agents that run untrusted code as a stated use case. No independent benchmarks yet; attestation checks are yours to set up |
-| **MachineAuth** | Self-hosted OAuth 2.0 server that issues short-lived JWTs to agents via client credentials | Replaces shared long-lived API keys. The Show HN title says "Google login", but it is machine-to-machine auth. Early project; read the code first |
-| **Nvidia RTX Spark desktops** | Compact ASUS, Dell and MSI PCs with up to 128GB unified memory for local models | On sale since Nov 18 for running agents locally. Prices differ by source and Windows-on-Arm app compatibility varies |
+| **Puppet CVE-2026-115731** | Deserialization RCE in Puppet Server report processing; any CA-signed agent cert can trigger it | Server often holds the fleet's CA key. CISA lists it as exploited, federal deadline is Dec 1, public PoC reported. Patches out since Nov 3 |
+| **Cisco Expressway CVE-2026-76466** | Unauthenticated root command execution, CVSS 9.8, clustered deployments only | No workaround, fix is X15.5.20. Attacks reported soon after PoC appeared; sources disagree on KEV status, so check the live catalog |
+| **Gemini API CLI** | Stateless, dependency-free CLI that lets coding agents like Claude Code, Codex or Cursor call Gemini models | Wire it in via AGENTS.md or CLAUDE.md. Separate from the 2025 Gemini CLI agent; reported as preview |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-11-29.md">archive/2026-11-29.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-11-30.md">archive/2026-11-30.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

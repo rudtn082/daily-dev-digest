@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-11-29
+## 오늘 — 2026-11-30
 
-더 가볍고, 더 격리되고, 로컬로 도는 에이전트.
+컨트롤 플레인부터 패치하고, 에이전트에 Gemini를 연결하자.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **Gemini API Tool Retrieval** | 프리뷰 기능. 도구에 `defer_loading`을 걸면 작업에 필요한 도구의 스키마만 API가 가져옴 | 도구가 많은 에이전트의 토큰 낭비와 도구 선택 정확도 저하를 겨냥. Interactions API 한정, Gemini 3.6 이상, GA 일정 없음. 돌아다니는 절감 수치는 Google 발표가 아님 |
-| **AWS Nitro Sandboxes** | EKS 파드, ECS 태스크, EC2 워크로드마다 자체 커널을 가진 경량 자식 VM | 11월 9일 출시, 신뢰할 수 없는 코드를 돌리는 에이전트를 대표 용도로 제시. 독립 벤치마크는 아직 없고, 증명(attestation) 검증은 직접 구성해야 함 |
-| **MachineAuth** | 클라이언트 자격 증명 방식으로 에이전트에 단기 JWT를 발급하는 셀프호스트 OAuth 2.0 서버 | 장기 공유 API 키를 대체. Show HN 제목은 "Google login"이지만 실제로는 머신 간 인증. 초기 프로젝트라 코드부터 확인 필요 |
-| **Nvidia RTX Spark 데스크톱** | 최대 128GB 통합 메모리를 갖춘 ASUS·Dell·MSI 소형 PC, 로컬 모델용 | 11월 18일 판매 시작, 에이전트를 로컬에서 돌리는 용도. 가격은 출처마다 다르고 Windows on Arm 앱 호환성도 제각각 |
+| **Puppet CVE-2026-115731** | Puppet Server 리포트 처리의 역직렬화 RCE. CA 서명 에이전트 인증서만 있으면 트리거 가능 | 이 서버가 전체 플릿의 CA 키를 쥐고 있는 경우가 많음. CISA가 악용 중으로 등재, 연방 기한은 12월 1일, 공개 PoC 보고됨. 패치는 11월 3일부터 배포 |
+| **Cisco Expressway CVE-2026-76466** | 인증 없이 root 명령 실행, CVSS 9.8, 클러스터 구성에만 해당 | 우회책 없음, 해결은 X15.5.20. PoC 공개 직후 공격이 보고됨. KEV 등재 여부는 출처마다 달라 최신 카탈로그 확인 필요 |
+| **Gemini API CLI** | Claude Code, Codex, Cursor 같은 코딩 에이전트가 Gemini 모델을 부르게 해주는 무상태·무의존성 CLI | AGENTS.md나 CLAUDE.md에 적어두면 연결됨. 2025년의 Gemini CLI 에이전트와는 별개 제품, 프리뷰로 알려짐 |
 
-<sub>오늘 출처는 <a href="../archive/2026-11-29.md">archive/2026-11-29.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-11-30.md">archive/2026-11-30.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---

@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-11-29
+## 今天 — 2026-11-30
 
-更精简、更隔离、跑在本地的智能体。
+先给控制平面打补丁,再把 Gemini 接进你的智能体。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **Gemini API Tool Retrieval** | 预览功能:给工具加上 `defer_loading`,API 只为当前任务需要的工具获取完整 schema | 针对工具众多的智能体的 token 浪费和选工具准确率下降。仅限 Interactions API,需 Gemini 3.6 及以上,尚无 GA 时间。外面流传的节省数字并非 Google 官方数据 |
-| **AWS Nitro Sandboxes** | 为 EKS Pod、ECS 任务或 EC2 工作负载提供带独立内核的轻量子虚拟机 | 11 月 9 日发布,明确把运行不可信代码的智能体作为用途。暂无独立基准测试,证明(attestation)校验需自行配置 |
-| **MachineAuth** | 自托管 OAuth 2.0 服务器,通过客户端凭据流向智能体签发短期 JWT | 用来取代长期共享的 API 密钥。Show HN 标题写的是"Google login",实际是机器对机器认证。项目尚早,先读代码再用 |
-| **Nvidia RTX Spark 台式机** | ASUS、Dell、MSI 的紧凑型 PC,最高 128GB 统一内存,面向本地模型 | 11 月 18 日开售,用于在本地运行智能体。各来源报价不一,Windows on Arm 的应用兼容性也参差不齐 |
+| **Puppet CVE-2026-115731** | Puppet Server 报告处理中的反序列化 RCE,持有 CA 签发的代理证书即可触发 | 该服务器往往掌握整个集群的 CA 密钥。CISA 已列为被利用,联邦修复期限为 12 月 1 日,有公开 PoC 的报道。补丁自 11 月 3 日起提供 |
+| **Cisco Expressway CVE-2026-76466** | 无需认证即可以 root 身份执行命令,CVSS 9.8,仅影响集群部署 | 无临时缓解办法,修复版本为 X15.5.20。PoC 出现后不久即有攻击报道。各来源对是否列入 KEV 说法不一,请查看最新目录 |
+| **Gemini API CLI** | 无状态、无依赖的 CLI,让 Claude Code、Codex、Cursor 等编码智能体调用 Gemini 模型 | 写进 AGENTS.md 或 CLAUDE.md 即可接入。与 2025 年的 Gemini CLI 智能体是不同产品,据报道为预览版 |
 
-<sub>今日来源见 <a href="../archive/2026-11-29.md">archive/2026-11-29.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-11-30.md">archive/2026-11-30.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---
