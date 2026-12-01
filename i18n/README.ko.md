@@ -21,17 +21,18 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-11-30
+## 오늘 — 2026-12-01
 
-컨트롤 플레인부터 패치하고, 에이전트에 Gemini를 연결하자.
+이번 주 KEV 목록은 관리 도구와 협업 서버가 채웠다.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **Puppet CVE-2026-115731** | Puppet Server 리포트 처리의 역직렬화 RCE. CA 서명 에이전트 인증서만 있으면 트리거 가능 | 이 서버가 전체 플릿의 CA 키를 쥐고 있는 경우가 많음. CISA가 악용 중으로 등재, 연방 기한은 12월 1일, 공개 PoC 보고됨. 패치는 11월 3일부터 배포 |
-| **Cisco Expressway CVE-2026-76466** | 인증 없이 root 명령 실행, CVSS 9.8, 클러스터 구성에만 해당 | 우회책 없음, 해결은 X15.5.20. PoC 공개 직후 공격이 보고됨. KEV 등재 여부는 출처마다 달라 최신 카탈로그 확인 필요 |
-| **Gemini API CLI** | Claude Code, Codex, Cursor 같은 코딩 에이전트가 Gemini 모델을 부르게 해주는 무상태·무의존성 CLI | AGENTS.md나 CLAUDE.md에 적어두면 연결됨. 2025년의 Gemini CLI 에이전트와는 별개 제품, 프리뷰로 알려짐 |
+| **Project MONAI MONAI Label CVE-2026-133968** | 인증 없는 경로 탐색. 데이터스토어 밖에 파일을 써서 RCE로 이어질 수 있음. CVSS 9.8 | 11월 23일부터 CISA KEV 등재. EPSS 62.7%로 이번 주 묶음 중 최고 |
+| **Vates Xen Orchestra CVE-2026-133469** | 인증 우회: 빈 JSON 객체가 든 토큰으로 관리자 작업 가능. CVSS 9.8 | 11월 25일부터 KEV 등재, EPSS 33.3%. 하이퍼바이저를 관리하는 도구라 뚫리면 아래 VM 전부에 영향 |
+| **Mitel MiCollab CVE-2026-133303 / CVE-2026-133323** | AWV 회의 컴포넌트의 인증 없는 XML 인젝션과 OS 명령 인젝션, 각각 CVSS 9.8 | 둘 다 11월 25일 KEV 추가. 같은 컴포넌트에서 두 건이 나와 추가 발견 가능성이 있음 |
+| **HPE Juniper Session Smart CVE-2026-103406** | 조작된 salt minion ID를 통한 OS 명령 인젝션, root 권한 실행, CVSS 9.8 | 11월 25일부터 KEV 등재. 네트워크 컨트롤러는 서버보다 패치가 늦는 경우가 많음 |
 
-<sub>오늘 출처는 <a href="../archive/2026-11-30.md">archive/2026-11-30.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-12-01.md">archive/2026-12-01.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---

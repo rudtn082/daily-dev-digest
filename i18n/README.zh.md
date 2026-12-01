@@ -21,17 +21,18 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-11-30
+## 今天 — 2026-12-01
 
-先给控制平面打补丁,再把 Gemini 接进你的智能体。
+本周的 KEV 名单,被管理工具和协作服务器占满。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **Puppet CVE-2026-115731** | Puppet Server 报告处理中的反序列化 RCE,持有 CA 签发的代理证书即可触发 | 该服务器往往掌握整个集群的 CA 密钥。CISA 已列为被利用,联邦修复期限为 12 月 1 日,有公开 PoC 的报道。补丁自 11 月 3 日起提供 |
-| **Cisco Expressway CVE-2026-76466** | 无需认证即可以 root 身份执行命令,CVSS 9.8,仅影响集群部署 | 无临时缓解办法,修复版本为 X15.5.20。PoC 出现后不久即有攻击报道。各来源对是否列入 KEV 说法不一,请查看最新目录 |
-| **Gemini API CLI** | 无状态、无依赖的 CLI,让 Claude Code、Codex、Cursor 等编码智能体调用 Gemini 模型 | 写进 AGENTS.md 或 CLAUDE.md 即可接入。与 2025 年的 Gemini CLI 智能体是不同产品,据报道为预览版 |
+| **Project MONAI MONAI Label CVE-2026-133968** | 未认证路径遍历,可在数据存储目录之外写文件,可能导致 RCE。CVSS 9.8 | 11 月 23 日起列入 CISA KEV。EPSS 62.7%,为本周这批中最高 |
+| **Vates Xen Orchestra CVE-2026-133469** | 认证绕过:带空 JSON 对象的令牌即可执行管理操作。CVSS 9.8 | 11 月 25 日起列入 KEV,EPSS 33.3%。它管理虚拟化主机,被绕过会波及下面所有虚拟机 |
+| **Mitel MiCollab CVE-2026-133303 / CVE-2026-133323** | AWV 会议组件中未认证的 XML 注入和操作系统命令注入,各为 CVSS 9.8 | 两者均于 11 月 25 日加入 KEV。同一组件接连出现两个漏洞,后续可能还有 |
+| **HPE Juniper Session Smart CVE-2026-103406** | 通过构造的 salt minion ID 进行操作系统命令注入,以 root 身份执行,CVSS 9.8 | 11 月 25 日起列入 KEV。网络控制器的补丁节奏往往慢于服务器 |
 
-<sub>今日来源见 <a href="../archive/2026-11-30.md">archive/2026-11-30.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-01.md">archive/2026-12-01.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

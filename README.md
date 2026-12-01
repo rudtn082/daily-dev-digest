@@ -23,17 +23,18 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-11-30
+## 🔥 Latest edition — 2026-12-01
 
-> Theme: *Patch the control plane, then plug Gemini into your agent*
+> Theme: *Admin tools and collaboration servers are the week's KEV entries*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Puppet CVE-2026-115731** | Deserialization RCE in Puppet Server report processing; any CA-signed agent cert can trigger it | Server often holds the fleet's CA key. CISA lists it as exploited, federal deadline is Dec 1, public PoC reported. Patches out since Nov 3 |
-| **Cisco Expressway CVE-2026-76466** | Unauthenticated root command execution, CVSS 9.8, clustered deployments only | No workaround, fix is X15.5.20. Attacks reported soon after PoC appeared; sources disagree on KEV status, so check the live catalog |
-| **Gemini API CLI** | Stateless, dependency-free CLI that lets coding agents like Claude Code, Codex or Cursor call Gemini models | Wire it in via AGENTS.md or CLAUDE.md. Separate from the 2025 Gemini CLI agent; reported as preview |
+| **Project MONAI MONAI Label CVE-2026-133968** | Unauthenticated path traversal; files written outside the datastore, potentially RCE. CVSS 9.8 | On CISA KEV since Nov 23. Its EPSS of 62.7% was the highest in the week's batch |
+| **Vates Xen Orchestra CVE-2026-133469** | Auth bypass: a token with an empty JSON object grants admin actions. CVSS 9.8 | On KEV since Nov 25, EPSS 33.3%. It manages hypervisors, so a bypass reaches every VM |
+| **Mitel MiCollab CVE-2026-133303 / CVE-2026-133323** | Unauthenticated XML injection and OS command injection in the AWV conferencing component, CVSS 9.8 each | Both added to KEV Nov 25. Two bugs in one component suggests more may follow |
+| **HPE Juniper Session Smart CVE-2026-103406** | OS command injection via a crafted salt minion ID, runs as root, CVSS 9.8 | On KEV since Nov 25. Network controllers often patch slower than servers |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-11-30.md">archive/2026-11-30.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-01.md">archive/2026-12-01.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
