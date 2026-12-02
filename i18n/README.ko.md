@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-12-01
+## 오늘 — 2026-12-02
 
-이번 주 KEV 목록은 관리 도구와 협업 서버가 채웠다.
+re:Invent에서 대형 오픈 웨이트 모델이 나왔고, 패치된 RCE 두 건은 계속 악용되고 있다.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **Project MONAI MONAI Label CVE-2026-133968** | 인증 없는 경로 탐색. 데이터스토어 밖에 파일을 써서 RCE로 이어질 수 있음. CVSS 9.8 | 11월 23일부터 CISA KEV 등재. EPSS 62.7%로 이번 주 묶음 중 최고 |
-| **Vates Xen Orchestra CVE-2026-133469** | 인증 우회: 빈 JSON 객체가 든 토큰으로 관리자 작업 가능. CVSS 9.8 | 11월 25일부터 KEV 등재, EPSS 33.3%. 하이퍼바이저를 관리하는 도구라 뚫리면 아래 VM 전부에 영향 |
-| **Mitel MiCollab CVE-2026-133303 / CVE-2026-133323** | AWV 회의 컴포넌트의 인증 없는 XML 인젝션과 OS 명령 인젝션, 각각 CVSS 9.8 | 둘 다 11월 25일 KEV 추가. 같은 컴포넌트에서 두 건이 나와 추가 발견 가능성이 있음 |
-| **HPE Juniper Session Smart CVE-2026-103406** | 조작된 salt minion ID를 통한 OS 명령 인젝션, root 권한 실행, CVSS 9.8 | 11월 25일부터 KEV 등재. 네트워크 컨트롤러는 서버보다 패치가 늦는 경우가 많음 |
+| **Amazon Ergo** | 아마존이 처음 자체 개발한 오픈 웨이트 모델. 1.1T 파라미터 MoE, 활성 약 55B, 장기 코딩 에이전트용 | 12월 1일 re:Invent에서 공개, 가중치는 Hugging Face에, Bedrock과 Kiro에서 바로 사용 가능. 아마존 스스로 최상위 비공개 모델보다 뒤처진다고 밝힘 |
+| **WP Rocket CVE-2026-125812** | WordPress 플러그인의 인증 없는 경로 탐색이 PHP 실행으로 이어짐, CVSS 9.8. 3.24.2에서 수정 | 패치 6일 뒤인 11월 25일부터 악용 보고. 업데이트 안 한 사이트가 표적 |
+| **Java4Shell CVE-2026-114938** | x86-64 HotSpot C2의 Base64 intrinsic에서 힙 범위 밖 쓰기, AVX-512 CPU와 연관 | 11월 17일 Calif가 공개, Oracle 11월 CPU에서 수정. 출처마다 점수가 달라 직접 쓰는 JDK 빌드 확인 필요 |
 
-<sub>오늘 출처는 <a href="../archive/2026-12-01.md">archive/2026-12-01.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-12-02.md">archive/2026-12-02.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---

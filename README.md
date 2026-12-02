@@ -23,18 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-01
+## 🔥 Latest edition — 2026-12-02
 
-> Theme: *Admin tools and collaboration servers are the week's KEV entries*
+> Theme: *A big open-weight model lands at re:Invent while two patched RCEs keep getting exploited*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Project MONAI MONAI Label CVE-2026-133968** | Unauthenticated path traversal; files written outside the datastore, potentially RCE. CVSS 9.8 | On CISA KEV since Nov 23. Its EPSS of 62.7% was the highest in the week's batch |
-| **Vates Xen Orchestra CVE-2026-133469** | Auth bypass: a token with an empty JSON object grants admin actions. CVSS 9.8 | On KEV since Nov 25, EPSS 33.3%. It manages hypervisors, so a bypass reaches every VM |
-| **Mitel MiCollab CVE-2026-133303 / CVE-2026-133323** | Unauthenticated XML injection and OS command injection in the AWV conferencing component, CVSS 9.8 each | Both added to KEV Nov 25. Two bugs in one component suggests more may follow |
-| **HPE Juniper Session Smart CVE-2026-103406** | OS command injection via a crafted salt minion ID, runs as root, CVSS 9.8 | On KEV since Nov 25. Network controllers often patch slower than servers |
+| **Amazon Ergo** | Amazon's first in-house open-weight model: 1.1T-parameter MoE, ~55B active, aimed at long-horizon coding agents | Announced at re:Invent Dec 1, weights on Hugging Face, live on Bedrock and Kiro. Amazon itself says it trails the top closed models |
+| **WP Rocket CVE-2026-125812** | Unauthenticated path traversal to PHP execution in the WordPress plugin, CVSS 9.8. Fixed in 3.24.2 | Exploitation reported from Nov 25, six days after the patch. Unpatched sites are the target |
+| **Java4Shell CVE-2026-114938** | Heap out-of-bounds write in HotSpot's C2 Base64 intrinsic on x86-64, tied to AVX-512 CPUs | Disclosed by Calif Nov 17, fixed in Oracle's November CPU. Scores vary by source, so check your own JDK build |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-01.md">archive/2026-12-01.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-02.md">archive/2026-12-02.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
