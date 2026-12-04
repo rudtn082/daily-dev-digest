@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-02
+## 🔥 Latest edition — 2026-12-04
 
-> Theme: *A big open-weight model lands at re:Invent while two patched RCEs keep getting exploited*
+> Theme: *Patch your nginx, peek at a European model mid-training, and try a new terminal multiplexer*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Amazon Ergo** | Amazon's first in-house open-weight model: 1.1T-parameter MoE, ~55B active, aimed at long-horizon coding agents | Announced at re:Invent Dec 1, weights on Hugging Face, live on Bedrock and Kiro. Amazon itself says it trails the top closed models |
-| **WP Rocket CVE-2026-125812** | Unauthenticated path traversal to PHP execution in the WordPress plugin, CVSS 9.8. Fixed in 3.24.2 | Exploitation reported from Nov 25, six days after the patch. Unpatched sites are the target |
-| **Java4Shell CVE-2026-114938** | Heap out-of-bounds write in HotSpot's C2 Base64 intrinsic on x86-64, tied to AVX-512 CPUs | Disclosed by Calif Nov 17, fixed in Oracle's November CPU. Scores vary by source, so check your own JDK build |
+| **NGINX2Root (CVE-2026-123007, CVE-2026-123633)** | Two critical HTTP/2 flaws in nginx, fixed in 1.30.7 and 1.31.9 | Public PoC for one appeared with the Nov 18 fix. Severity ratings differ by source. Disabling HTTP/2 is the stopgap |
+| **OpenEuroLLM Prelude 9B** | A 9B dense European base model, Apache 2.0, published as intermediate checkpoints while still training | A work-in-progress research artifact, not a finished release. Reportedly on the Dec 3 HN front page (unconfirmed) |
+| **Rex** | Superlogical's free terminal multiplexer for macOS and iOS | Mostly described as beta; one Dec 3 listing says GA. Check its status before relying on it |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-02.md">archive/2026-12-02.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-04.md">archive/2026-12-04.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
