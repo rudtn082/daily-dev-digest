@@ -21,17 +21,18 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-04
+## 今天 — 2026-12-05
 
-先给 nginx 打补丁,再看看训练中的欧洲模型,顺便试试新的终端复用器。
+先把 PLC 的工程端口锁起来,再等 Nemotron 4,顺便试试到 1.0 的 Python 类型检查器。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **NGINX2Root (CVE-2026-123007, CVE-2026-123633)** | nginx 中两个严重的 HTTP/2 漏洞,1.30.7 和 1.31.9 已修复 | 11 月 18 日补丁发布当天出现其中一个的公开 PoC。各来源的严重程度评级不同。临时办法是禁用 HTTP/2 |
-| **OpenEuroLLM Prelude 9B** | 9B dense 欧洲基础模型,Apache 2.0,以训练中间检查点的形式发布 | 是进行中的研究产物,并非正式版。有聚合页称其登上 12 月 3 日 HN 首页,未能证实 |
-| **Rex** | Superlogical 推出的 macOS 和 iOS 免费终端复用器 | 多数来源称其为测试版,12 月 3 日有一份列表标为正式发布。使用前请确认当前状态 |
+| **CODESYS Control Runtime CVE-2026-127148** | 工业控制器运行时中的严重越界写入漏洞(CVSS 3.1 9.8),无需认证即可触达 | 3.5.22.50 已修复,Linux 类运行时的 4.24.0.0 原计划 12 月发布。尚无确认的利用,但研究公司手握可用的利用代码。别把在线协议暴露到互联网 |
+| **NVIDIA Nemotron 4** | 面向长时间编码与知识工作智能体的开放权重模型系列 | 12 月 1 日发布。Super 预计 2027 年初先行,Ultra 和 Lightning 随后。吞吐量 5 倍是 NVIDIA 自己的说法 |
+| **ty 1.0** | Astral 用 Rust 写的 Python 类型检查器兼语言服务器 | Astral 称现在可以推荐用于生产环境。值得在分支上和 mypy、Pyright 对比试试 |
+| **Claude Managed Agents on Amazon Bedrock** | 在 Bedrock 上使用的 Anthropic 托管智能体运行环境 | 12 月 1 日起在 14 个 AWS 区域预览。除模型和 AWS 资源外不额外收费。预览期条款可能变化 |
 
-<sub>今日来源见 <a href="../archive/2026-12-04.md">archive/2026-12-04.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-05.md">archive/2026-12-05.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

@@ -23,17 +23,18 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-04
+## 🔥 Latest edition — 2026-12-05
 
-> Theme: *Patch your nginx, peek at a European model mid-training, and try a new terminal multiplexer*
+> Theme: *Lock down your PLC's engineering port, wait for Nemotron 4, and try a 1.0 Python type checker*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **NGINX2Root (CVE-2026-123007, CVE-2026-123633)** | Two critical HTTP/2 flaws in nginx, fixed in 1.30.7 and 1.31.9 | Public PoC for one appeared with the Nov 18 fix. Severity ratings differ by source. Disabling HTTP/2 is the stopgap |
-| **OpenEuroLLM Prelude 9B** | A 9B dense European base model, Apache 2.0, published as intermediate checkpoints while still training | A work-in-progress research artifact, not a finished release. Reportedly on the Dec 3 HN front page (unconfirmed) |
-| **Rex** | Superlogical's free terminal multiplexer for macOS and iOS | Mostly described as beta; one Dec 3 listing says GA. Check its status before relying on it |
+| **CODESYS Control Runtime CVE-2026-127148** | A critical out-of-bounds write (CVSS 3.1 9.8) in industrial controller runtimes, reachable without authentication | Fixed in 3.5.22.50; the Linux-style 4.24.0.0 build was only planned for December. No confirmed exploitation, but a researcher holds a working exploit. Keep the online protocol off the internet |
+| **NVIDIA Nemotron 4** | An open-weight model family for long-running coding and knowledge agents | Announced Dec 1; Super is expected early 2027, with Ultra and Lightning after. The 5x throughput figure is NVIDIA's own claim |
+| **ty 1.0** | Astral's Rust-based Python type checker and language server | Astral now says it's ready to recommend for production use. Worth trying on a branch against mypy or Pyright |
+| **Claude Managed Agents on Amazon Bedrock** | A hosted agent runtime from Anthropic, available on Bedrock | In preview since Dec 1 across 14 AWS Regions, with no charge beyond models and AWS resources. Preview terms can change |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-04.md">archive/2026-12-04.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-05.md">archive/2026-12-05.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
