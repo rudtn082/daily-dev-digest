@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今日 — 2026-12-05
+## 今日 — 2026-12-06
 
-PLCのエンジニアリングポートを閉じ、Nemotron 4を待ち、1.0になったPython型チェッカーを試す日。
+量子耐性のトンネル、EUホスティングの推論、画像・動画検索向けのオープン埋め込みモデル。地味だが実用的なインフラ更新の日。
 
 | ピック | 何か | 注目の理由 |
 |------|-----------|-----------|
-| **CODESYS Control Runtime CVE-2026-127148** | 産業用コントローラのランタイムにある深刻なout-of-bounds write(CVSS 3.1 9.8)。認証なしで到達可能 | 3.5.22.50で修正、Linux系の4.24.0.0は12月予定だった。悪用は未確認だが、研究会社が動作するエクスプロイトを保有。オンラインプロトコルはインターネットに出さないこと |
-| **NVIDIA Nemotron 4** | 長時間のコーディング・知識作業エージェント向けオープンウェイトモデル群 | 12月1日発表。まずSuperが2027年初頭、その後UltraとLightning。スループット5倍はNVIDIA自身の主張 |
-| **ty 1.0** | AstralのRust製Python型チェッカー兼言語サーバ | Astralが本番利用を勧められる段階になったと表明。ブランチでmypyやPyrightと比べる価値あり |
-| **Claude Managed Agents on Amazon Bedrock** | BedrockでAnthropicのホスト型エージェント実行環境を使える | 12月1日からAWS 14リージョンでプレビュー。モデルとAWSリソース以外の追加料金なし。プレビューゆえ条件は変わりうる |
+| **Tailscale v1.106** | WireGuardの上に載せたハイブリッド耐量子ハンドシェイク(ML-KEM-768) | 「今盗んで後で解読」攻撃への備え。両端が1.106以上である必要があり、そうでなければ通常のWireGuardに戻る。Tailscaleは最初の一歩としている |
+| **Hetzner Inference API** | OpenAI・Anthropic互換エンドポイントで使うEUホスティングのオープンウェイトモデル | 12月1日に正式商用化。GLM 5.3、GLM 5.3 Flash、Kolibri 1、BGE M3で開始。ゼロ保持は自己申告で、毎回会話履歴全体を送り直す必要がある |
+| **Mistral Multimodal Embed (Clipstral)** | 画像・動画・多言語テキストを同じ空間に埋め込むオープンな1.24Bエンコーダ | Apache 2.0、11月30日公開。ベンチマークはMistral自身の結果で、パブリックプレビュー扱い |
 
-<sub>本日の出典は <a href="../archive/2026-12-05.md">archive/2026-12-05.md</a> にあります。</sub>
+<sub>本日の出典は <a href="../archive/2026-12-06.md">archive/2026-12-06.md</a> にあります。</sub>
 <!-- LATEST:END -->
 
 ---

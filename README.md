@@ -23,18 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-05
+## 🔥 Latest edition — 2026-12-06
 
-> Theme: *Lock down your PLC's engineering port, wait for Nemotron 4, and try a 1.0 Python type checker*
+> Theme: *Quiet infrastructure upgrades — quantum-hardened tunnels, EU-hosted inference, and an open embedder for image and video search*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **CODESYS Control Runtime CVE-2026-127148** | A critical out-of-bounds write (CVSS 3.1 9.8) in industrial controller runtimes, reachable without authentication | Fixed in 3.5.22.50; the Linux-style 4.24.0.0 build was only planned for December. No confirmed exploitation, but a researcher holds a working exploit. Keep the online protocol off the internet |
-| **NVIDIA Nemotron 4** | An open-weight model family for long-running coding and knowledge agents | Announced Dec 1; Super is expected early 2027, with Ultra and Lightning after. The 5x throughput figure is NVIDIA's own claim |
-| **ty 1.0** | Astral's Rust-based Python type checker and language server | Astral now says it's ready to recommend for production use. Worth trying on a branch against mypy or Pyright |
-| **Claude Managed Agents on Amazon Bedrock** | A hosted agent runtime from Anthropic, available on Bedrock | In preview since Dec 1 across 14 AWS Regions, with no charge beyond models and AWS resources. Preview terms can change |
+| **Tailscale v1.106** | A hybrid post-quantum handshake (ML-KEM-768) layered on WireGuard | Aimed at "harvest now, decrypt later." Both ends need 1.106+, otherwise it falls back to plain WireGuard. Tailscale calls it a first step |
+| **Hetzner Inference API** | EU-hosted open-weight models behind OpenAI- and Anthropic-compatible endpoints | Commercial since Dec 1 with GLM 5.3, GLM 5.3 Flash, Kolibri 1 and BGE M3. Zero retention is self-reported, and you resend full history each call |
+| **Mistral Multimodal Embed (Clipstral)** | An open 1.24B encoder that embeds images, video and multilingual text in one space | Apache 2.0, released Nov 30. Benchmarks are Mistral's own and it's labeled Public Preview |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-05.md">archive/2026-12-05.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-06.md">archive/2026-12-06.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

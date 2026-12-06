@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-05
+## 今天 — 2026-12-06
 
-先把 PLC 的工程端口锁起来,再等 Nemotron 4,顺便试试到 1.0 的 Python 类型检查器。
+抗量子的隧道、欧盟托管的推理服务,还有一个做图像和视频检索的开源嵌入模型。安静但实用的基础设施升级日。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **CODESYS Control Runtime CVE-2026-127148** | 工业控制器运行时中的严重越界写入漏洞(CVSS 3.1 9.8),无需认证即可触达 | 3.5.22.50 已修复,Linux 类运行时的 4.24.0.0 原计划 12 月发布。尚无确认的利用,但研究公司手握可用的利用代码。别把在线协议暴露到互联网 |
-| **NVIDIA Nemotron 4** | 面向长时间编码与知识工作智能体的开放权重模型系列 | 12 月 1 日发布。Super 预计 2027 年初先行,Ultra 和 Lightning 随后。吞吐量 5 倍是 NVIDIA 自己的说法 |
-| **ty 1.0** | Astral 用 Rust 写的 Python 类型检查器兼语言服务器 | Astral 称现在可以推荐用于生产环境。值得在分支上和 mypy、Pyright 对比试试 |
-| **Claude Managed Agents on Amazon Bedrock** | 在 Bedrock 上使用的 Anthropic 托管智能体运行环境 | 12 月 1 日起在 14 个 AWS 区域预览。除模型和 AWS 资源外不额外收费。预览期条款可能变化 |
+| **Tailscale v1.106** | 叠加在 WireGuard 之上的混合后量子握手(ML-KEM-768) | 针对"先截获、后解密"攻击。两端都需 1.106 及以上,否则回退到普通 WireGuard。Tailscale 称这只是第一步 |
+| **Hetzner Inference API** | 欧盟托管的开放权重模型,兼容 OpenAI 和 Anthropic 接口 | 12 月 1 日正式商用,首批有 GLM 5.3、GLM 5.3 Flash、Kolibri 1 和 BGE M3。零留存是官方自述,且每次调用都要重发完整对话历史 |
+| **Mistral Multimodal Embed (Clipstral)** | 把图像、视频和多语言文本嵌入同一空间的开源 1.24B 编码器 | Apache 2.0,11 月 30 日发布。基准测试为 Mistral 自测,目前是公开预览 |
 
-<sub>今日来源见 <a href="../archive/2026-12-05.md">archive/2026-12-05.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-06.md">archive/2026-12-06.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

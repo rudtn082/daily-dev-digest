@@ -21,18 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-12-05
+## 오늘 — 2026-12-06
 
-PLC 엔지니어링 포트부터 잠그고, Nemotron 4를 기다리고, 1.0이 된 파이썬 타입 체커를 써볼 만한 날.
+양자 대비 터널, EU 호스팅 추론, 이미지·영상 검색용 오픈 임베더까지. 조용하지만 쓸모 있는 인프라 업그레이드의 날.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **CODESYS Control Runtime CVE-2026-127148** | 산업용 컨트롤러 런타임의 치명적 out-of-bounds write(CVSS 3.1 9.8). 인증 없이 접근 가능 | 3.5.22.50에서 수정, 리눅스 계열 4.24.0.0 빌드는 12월 예정이었음. 확인된 악용은 없지만 연구사가 동작하는 익스플로잇을 보유. 온라인 프로토콜은 인터넷에 노출하지 말 것 |
-| **NVIDIA Nemotron 4** | 장시간 코딩·지식 작업 에이전트용 오픈 웨이트 모델 패밀리 | 12월 1일 발표. Super가 2027년 초 먼저, 이후 Ultra와 Lightning. 처리량 5배는 NVIDIA 자체 주장 |
-| **ty 1.0** | Astral의 Rust 기반 파이썬 타입 체커 겸 언어 서버 | Astral이 이제 프로덕션 사용을 권할 만하다고 밝힘. 브랜치에서 mypy·Pyright와 비교해 볼 만함 |
-| **Claude Managed Agents on Amazon Bedrock** | Bedrock에서 쓰는 Anthropic의 호스팅 에이전트 런타임 | 12월 1일부터 14개 AWS 리전에서 프리뷰. 모델·AWS 리소스 비용 외 추가 요금 없음. 프리뷰라 조건이 바뀔 수 있음 |
+| **Tailscale v1.106** | WireGuard 위에 얹은 하이브리드 양자내성 핸드셰이크(ML-KEM-768) | "지금 수집, 나중에 복호화" 공격 대비. 양쪽 모두 1.106 이상이어야 하고, 아니면 기존 WireGuard로 폴백. Tailscale은 첫 단계라고 설명 |
+| **Hetzner Inference API** | OpenAI·Anthropic 호환 엔드포인트를 쓰는 EU 호스팅 오픈 웨이트 모델 | 12월 1일 정식 상용화. GLM 5.3, GLM 5.3 Flash, Kolibri 1, BGE M3로 시작. 무보존은 자체 주장이고, 매 호출마다 전체 대화 이력을 다시 보내야 함 |
+| **Mistral Multimodal Embed (Clipstral)** | 이미지·영상·다국어 텍스트를 한 공간에 임베딩하는 오픈 1.24B 인코더 | Apache 2.0, 11월 30일 공개. 벤치마크는 Mistral 자체 결과이고 퍼블릭 프리뷰 상태 |
 
-<sub>오늘 출처는 <a href="../archive/2026-12-05.md">archive/2026-12-05.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-12-06.md">archive/2026-12-06.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---
