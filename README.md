@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-08
+## 🔥 Latest edition — 2026-12-10
 
-> Theme: *Smaller runtimes, narrower tools — Linux in a WASM module, an agent with one tool, and an open Indic-language model*
+> Theme: *A patch isn't the finish line — an Exchange zero-day with no fix, an Azure fix that leaves stolen secrets live, and a small model that picks instead of writes*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **unkernel** | A real Linux kernel compiled to a single WebAssembly module | Boots to a shell in under a second and runs unmodified aarch64 binaries. Topped EveryDev.ai's Nov 28–Dec 4 roundup; needs JSPI in the browser |
-| **Unharnessed** | A Rust coding-agent harness whose only tool is a persistent Python REPL | A counterpoint to many-tool harnesses; signs in with an existing AI subscription. Benchmark claim is third-party and unverified |
-| **Soket AI EKA-1** | An Apache 2.0 open-weight model aimed at Indian languages | Launched with a reported $27M seed round. Sources disagree on size and access, and no benchmarks are published |
+| **Exchange OWA zero-day (CVE-2026-145693)** | An exploited XSS flaw in Outlook on the web on self-managed Exchange Server | Microsoft has no security update yet; the stopgap is a CSP mitigation via the EM service or EOMT. Exchange Online is not affected |
+| **Azure API Management CVE-2026-139934** | A CVSS 9.8 incorrect-authorization bug in the Classic tiers, exploited in the wild | Microsoft's server-side fix doesn't revoke secrets already exposed, so APIM and referenced Key Vault secrets need rotating |
+| **NVIDIA Nemotron 3.5 Decision** | An 8B open-weight model that scores developer-supplied options in one forward pass | Previewed with Nemotron 4 and reported for mid-December, so not out yet. A cheap routing layer if it ships as described |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-08.md">archive/2026-12-08.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-10.md">archive/2026-12-10.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

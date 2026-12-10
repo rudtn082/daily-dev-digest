@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-08
+## 今天 — 2026-12-10
 
-塞进 WASM 的 Linux、只有一个工具的 Agent、面向印度语言的开源模型。越做越小、越收越窄的一天。
+打补丁不是终点的一天。还没有补丁的 Exchange 零日、修复后泄露的密钥依然有效的 Azure、只做选择不写文字的小模型。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **unkernel** | 把真正的 Linux 内核编译成单个 WebAssembly 模块 | 不到一秒启动到 shell,可运行未修改的 aarch64 二进制。登上 EveryDev.ai 11/28–12/4 周榜榜首。浏览器端需要 JSPI |
-| **Unharnessed** | 只把一个持久 Python REPL 当作工具的 Rust 编程 Agent 框架 | 与工具繁多的框架反其道而行,可用现有 AI 订阅登录。基准数据来自第三方,未经证实 |
-| **Soket AI EKA-1** | 面向印度语言的 Apache 2.0 开放权重模型 | 随约 2700 万美元种子轮一同发布。大小与获取条件各来源说法不一,也没有公布基准测试 |
+| **Exchange OWA 零日 (CVE-2026-145693)** | 自建 Exchange Server 的 Outlook on the web 中正被利用的 XSS 漏洞 | 暂无安全更新。临时办法是通过 EM 服务或 EOMT 应用 CSP 缓解。Exchange Online 不受影响 |
+| **Azure API Management CVE-2026-139934** | Classic 层级中 CVSS 9.8 的授权错误,已被实际利用 | Microsoft 的服务端修复不会让已暴露的密钥失效,需要轮换 APIM 及其引用的 Key Vault 密钥 |
+| **NVIDIA Nemotron 3.5 Decision** | 一次前向传播就给开发者提供的选项打分的 8B 开放权重模型 | 随 Nemotron 4 预告,据报道 12 月中旬发布,尚未上线。若如报道所述,可作廉价的路由层 |
 
-<sub>今日来源见 <a href="../archive/2026-12-08.md">archive/2026-12-08.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-10.md">archive/2026-12-10.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

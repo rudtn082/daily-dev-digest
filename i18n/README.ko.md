@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-12-08
+## 오늘 — 2026-12-10
 
-WASM 안에 들어간 리눅스, 도구를 하나만 쥔 에이전트, 인도 언어를 겨냥한 오픈 모델. 더 작고 더 좁게 가는 날.
+패치가 끝이 아닌 날. 패치가 아직 없는 Exchange 제로데이, 패치 후에도 유출된 비밀값이 살아 있는 Azure, 글을 쓰는 대신 고르기만 하는 작은 모델.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **unkernel** | 진짜 리눅스 커널을 WebAssembly 모듈 하나로 컴파일한 프로젝트 | 1초 안에 셸까지 부팅, 수정 없는 aarch64 바이너리 실행. EveryDev.ai 11/28~12/4 주간 1위. 브라우저에선 JSPI 필요 |
-| **Unharnessed** | 영속 Python REPL 하나만 도구로 쓰는 Rust 코딩 에이전트 하네스 | 도구 많은 하네스의 반대편 접근. 기존 AI 구독으로 로그인. 벤치마크 수치는 제3자 출처라 미확인 |
-| **Soket AI EKA-1** | 인도 언어를 겨냥한 Apache 2.0 오픈 웨이트 모델 | 약 2,700만 달러 시드 투자와 함께 공개. 크기·접근 조건은 출처마다 다르고 벤치마크는 미공개 |
+| **Exchange OWA 제로데이 (CVE-2026-145693)** | 자체 운영 Exchange Server의 Outlook on the web에서 악용 중인 XSS 취약점 | 아직 보안 업데이트 없음. 임시 조치는 EM 서비스나 EOMT로 적용하는 CSP 완화. Exchange Online은 영향 없음 |
+| **Azure API Management CVE-2026-139934** | Classic 티어의 CVSS 9.8 인가 오류, 실제 공격에 악용됨 | Microsoft의 서버 측 수정은 이미 노출된 비밀값을 무효화하지 않음. APIM과 참조하는 Key Vault 비밀값을 교체해야 함 |
+| **NVIDIA Nemotron 3.5 Decision** | 개발자가 준 선택지를 한 번의 순전파로 점수화하는 8B 오픈 웨이트 모델 | Nemotron 4와 함께 공개 예고, 12월 중순 출시 예정이라 아직 미공개. 보도대로면 저렴한 라우팅 계층 |
 
-<sub>오늘 출처는 <a href="../archive/2026-12-08.md">archive/2026-12-08.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-12-10.md">archive/2026-12-10.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---
