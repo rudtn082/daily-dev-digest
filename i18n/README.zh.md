@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-10
+## 今天 — 2026-12-12
 
-打补丁不是终点的一天。还没有补丁的 Exchange 零日、修复后泄露的密钥依然有效的 Azure、只做选择不写文字的小模型。
+减少活动部件的一天。目录同步的提权路径、把目录当作智能体的框架、只有一个原语的 harness。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **Exchange OWA 零日 (CVE-2026-145693)** | 自建 Exchange Server 的 Outlook on the web 中正被利用的 XSS 漏洞 | 暂无安全更新。临时办法是通过 EM 服务或 EOMT 应用 CSP 缓解。Exchange Online 不受影响 |
-| **Azure API Management CVE-2026-139934** | Classic 层级中 CVSS 9.8 的授权错误,已被实际利用 | Microsoft 的服务端修复不会让已暴露的密钥失效,需要轮换 APIM 及其引用的 Key Vault 密钥 |
-| **NVIDIA Nemotron 3.5 Decision** | 一次前向传播就给开发者提供的选项打分的 8B 开放权重模型 | 随 Nemotron 4 预告,据报道 12 月中旬发布,尚未上线。若如报道所述,可作廉价的路由层 |
+| **Entra Connect "SyncJacking" (CVE-2026-20961)** | 利用目录同步的硬匹配,把本地 AD 权限变成云端管理员权限的漏洞 | 12 月 8 日修复前已公开。CVSS 7.2,"利用可能性较低",暂无被利用报告。请升级 Entra Connect 并查看公告 |
+| **Vercel eve 1.0** | 把智能体当作目录的 Apache-2.0 TypeScript 框架 | 6 月预览后正式发布。每轮延迟从约 3 秒降到 0.4 秒是 Vercel 自己的基准测试 |
+| **JAZ** | 围绕单一 LLM 原语 `invoke` 构建的极简智能体 harness | MIT CSAIL 论文加开源仓库。性能优势是作者的说法,社区关注度目前很低 |
 
-<sub>今日来源见 <a href="../archive/2026-12-10.md">archive/2026-12-10.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-12.md">archive/2026-12-12.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

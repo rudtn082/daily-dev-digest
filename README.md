@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-10
+## 🔥 Latest edition — 2026-12-12
 
-> Theme: *A patch isn't the finish line — an Exchange zero-day with no fix, an Azure fix that leaves stolen secrets live, and a small model that picks instead of writes*
+> Theme: *Fewer moving parts — an identity-sync escalation path, agents as plain directories, and a harness with a single primitive*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Exchange OWA zero-day (CVE-2026-145693)** | An exploited XSS flaw in Outlook on the web on self-managed Exchange Server | Microsoft has no security update yet; the stopgap is a CSP mitigation via the EM service or EOMT. Exchange Online is not affected |
-| **Azure API Management CVE-2026-139934** | A CVSS 9.8 incorrect-authorization bug in the Classic tiers, exploited in the wild | Microsoft's server-side fix doesn't revoke secrets already exposed, so APIM and referenced Key Vault secrets need rotating |
-| **NVIDIA Nemotron 3.5 Decision** | An 8B open-weight model that scores developer-supplied options in one forward pass | Previewed with Nemotron 4 and reported for mid-December, so not out yet. A cheap routing layer if it ships as described |
+| **Entra Connect "SyncJacking" (CVE-2026-20961)** | A flaw that turns on-prem AD privileges into cloud admin via directory sync hard matching | Publicly disclosed before its December 8 fix; rated CVSS 7.2, "exploitation less likely", no exploitation reported. Upgrade Entra Connect and read the advisory |
+| **Vercel eve 1.0** | An Apache-2.0 TypeScript framework where an agent is a directory | Now generally available after a June preview. The latency gain (about 3s to 0.4s per turn) is Vercel's own benchmark |
+| **JAZ** | A minimal agent harness built around one LLM primitive, `invoke` | MIT CSAIL paper plus open-source repo; benchmark wins are the authors' claims and community traction is minimal so far |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-10.md">archive/2026-12-10.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-12.md">archive/2026-12-12.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
