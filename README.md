@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-12
+## 🔥 Latest edition — 2026-12-13
 
-> Theme: *Fewer moving parts — an identity-sync escalation path, agents as plain directories, and a harness with a single primitive*
+> Theme: *Appliances at the edge are being exploited again, and a small-active-parameter open model lands*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Entra Connect "SyncJacking" (CVE-2026-20961)** | A flaw that turns on-prem AD privileges into cloud admin via directory sync hard matching | Publicly disclosed before its December 8 fix; rated CVSS 7.2, "exploitation less likely", no exploitation reported. Upgrade Entra Connect and read the advisory |
-| **Vercel eve 1.0** | An Apache-2.0 TypeScript framework where an agent is a directory | Now generally available after a June preview. The latency gain (about 3s to 0.4s per turn) is Vercel's own benchmark |
-| **JAZ** | A minimal agent harness built around one LLM primitive, `invoke` | MIT CSAIL paper plus open-source repo; benchmark wins are the authors' claims and community traction is minimal so far |
+| **Cisco Secure Email Gateway CVE-2026-131530** | An Anti-Spam engine code-injection bug that gives an unauthenticated attacker root via SMTP headers | Exploited in the wild and in CISA KEV since December 9. Cisco scores it Medium (6.5) but rates impact Critical. Fix is an engine update to 3.13.3-118+, no workaround |
+| **F5 BIG-IP APM CVE-2026-145717** | Pre-auth code execution in BIG-IP APM's traffic microkernel when a VDI profile is configured | F5 confirms exploitation; added to KEV December 9. Attack details are unpublished and version ranges vary by source, so check F5's advisory |
+| **Qwen4-35B-A3B** | Alibaba's open multimodal MoE: 35B total, ~3B active, reported 1M-token context | Weights are out on Hugging Face, so it's a local-run candidate. License, pricing and benchmarks differ across sources, so verify before relying on it |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-12.md">archive/2026-12-12.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-13.md">archive/2026-12-13.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
