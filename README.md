@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-13
+## 🔥 Latest edition — 2026-12-14
 
-> Theme: *Appliances at the edge are being exploited again, and a small-active-parameter open model lands*
+> Theme: *The tools that run your builds and tickets are the new front door — and agents get a leash*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Cisco Secure Email Gateway CVE-2026-131530** | An Anti-Spam engine code-injection bug that gives an unauthenticated attacker root via SMTP headers | Exploited in the wild and in CISA KEV since December 9. Cisco scores it Medium (6.5) but rates impact Critical. Fix is an engine update to 3.13.3-118+, no workaround |
-| **F5 BIG-IP APM CVE-2026-145717** | Pre-auth code execution in BIG-IP APM's traffic microkernel when a VDI profile is configured | F5 confirms exploitation; added to KEV December 9. Attack details are unpublished and version ranges vary by source, so check F5's advisory |
-| **Qwen4-35B-A3B** | Alibaba's open multimodal MoE: 35B total, ~3B active, reported 1M-token context | Weights are out on Hugging Face, so it's a local-run candidate. License, pricing and benchmarks differ across sources, so verify before relying on it |
+| **Ivanti ITSM CVE-2026-126124** | Unauthenticated deserialization RCE in Ivanti IT Service Management, CVSS 10.0 | Disclosed December 8 with three SQLi fixes alongside. Fixed-version mapping varies by source, so check Ivanti's advisory |
+| **JetBrains TeamCity CVE-2026-136858** | Auth bypass (CVSS 9.1) that lets anyone reaching an on-prem server impersonate a build agent | Puts CI secrets at risk. Fixed in 2026.1.7 / 2026.2.3 / 2026.3; Cloud unaffected. Exploitation reports conflict |
+| **Crust** | Local gateway that intercepts and blocks risky agent tool calls (e.g. reading `.env`) | Resurfaced in this week's agent-safety feeds. Launch date unknown, and its license is source-available, so read it first |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-13.md">archive/2026-12-13.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-14.md">archive/2026-12-14.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
