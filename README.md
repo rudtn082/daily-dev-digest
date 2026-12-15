@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-14
+## 🔥 Latest edition — 2026-12-15
 
-> Theme: *The tools that run your builds and tickets are the new front door — and agents get a leash*
+> Theme: *The dev server and the web server are both front doors — and small models learn to decide instead of talk*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Ivanti ITSM CVE-2026-126124** | Unauthenticated deserialization RCE in Ivanti IT Service Management, CVSS 10.0 | Disclosed December 8 with three SQLi fixes alongside. Fixed-version mapping varies by source, so check Ivanti's advisory |
-| **JetBrains TeamCity CVE-2026-136858** | Auth bypass (CVSS 9.1) that lets anyone reaching an on-prem server impersonate a build agent | Puts CI secrets at risk. Fixed in 2026.1.7 / 2026.2.3 / 2026.3; Cloud unaffected. Exploitation reports conflict |
-| **Crust** | Local gateway that intercepts and blocks risky agent tool calls (e.g. reading `.env`) | Resurfaced in this week's agent-safety feeds. Launch date unknown, and its license is source-available, so read it first |
+| **Vite CVE-2026-140097** | Code-injection bug in the Vite dev server (and vite-plus), reachable via unauthenticated GET requests | Attacks reported December 10, added to CISA KEV December 11. Fixed in 6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7; 4.x and 5.x have no fix |
+| **NemesIIS CVE-2026-142748** | CVSS 9.8 pre-auth code injection in classic ASP.NET on IIS | Exploited within hours of the December 8 disclosure; over 1.2 million exposed instances counted. Affected Windows Server range varies by source |
+| **Cloudflare Clef 2** | Open-weight decision model on Workers AI that returns probabilities instead of text | Second generation after October's Clef. Benchmarks are third-party and the backbone is reported differently, so check the model card |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-14.md">archive/2026-12-14.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-15.md">archive/2026-12-15.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
