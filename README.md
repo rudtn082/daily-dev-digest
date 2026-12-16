@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-15
+## 🔥 Latest edition — 2026-12-16
 
-> Theme: *The dev server and the web server are both front doors — and small models learn to decide instead of talk*
+> Theme: *Management planes are the soft spot — and an open base model arrives with no assistant persona baked in*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Vite CVE-2026-140097** | Code-injection bug in the Vite dev server (and vite-plus), reachable via unauthenticated GET requests | Attacks reported December 10, added to CISA KEV December 11. Fixed in 6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7; 4.x and 5.x have no fix |
-| **NemesIIS CVE-2026-142748** | CVSS 9.8 pre-auth code injection in classic ASP.NET on IIS | Exploited within hours of the December 8 disclosure; over 1.2 million exposed instances counted. Affected Windows Server range varies by source |
-| **Cloudflare Clef 2** | Open-weight decision model on Workers AI that returns probabilities instead of text | Second generation after October's Clef. Benchmarks are third-party and the backbone is reported differently, so check the model card |
+| **VMware vCenter CVE-2026-123903** | CVSS 9.8 auth bypass in the vmdir directory service behind vCenter SSO | Second such bug days after CVE-2026-123890 (KEV Nov 20). Public PoC claims; KEV status for this one differs by source. Confirm fixed builds in VMSA-2026-0011 |
+| **Citrix NetScaler SVM CVE-2026-141110** | CVSS 9.4 authentication bypass in the NetScaler management console | Needs access to the SVM management IP. Fixed in 14.1-73.64 / 13.1-64.43; no exploitation confirmed at last check |
+| **Inkling 2 Mini Base** | Thinking Machines' open 26.4B looped-MoE pretraining-only checkpoint, Apache 2.0 | Released Dec 11 without an assistant persona, a clean start for post-training research. Parameter and context figures vary by source |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-15.md">archive/2026-12-15.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-16.md">archive/2026-12-16.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
