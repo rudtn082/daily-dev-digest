@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-16
+## 🔥 Latest edition — 2026-12-17
 
-> Theme: *Management planes are the soft spot — and an open base model arrives with no assistant persona baked in*
+> Theme: *Patch the runtimes under your servers — and agents learn to hand back files people can edit*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **VMware vCenter CVE-2026-123903** | CVSS 9.8 auth bypass in the vmdir directory service behind vCenter SSO | Second such bug days after CVE-2026-123890 (KEV Nov 20). Public PoC claims; KEV status for this one differs by source. Confirm fixed builds in VMSA-2026-0011 |
-| **Citrix NetScaler SVM CVE-2026-141110** | CVSS 9.4 authentication bypass in the NetScaler management console | Needs access to the SVM management IP. Fixed in 14.1-73.64 / 13.1-64.43; no exploitation confirmed at last check |
-| **Inkling 2 Mini Base** | Thinking Machines' open 26.4B looped-MoE pretraining-only checkpoint, Apache 2.0 | Released Dec 11 without an assistant persona, a clean start for post-training research. Parameter and context figures vary by source |
+| **Node.js December security release** | Fixes for 26.x, 24.x and 22.x (v26.15.0, v24.24.0, v22.24.0) | Reported 17 CVEs, incl. an HTTP/2 use-after-free (CVE-2026-143941); EOL lines get no patch. Counts vary by source |
+| **Microsoft IIS CVE-2026-105519** | Critical IIS flaw, patched out-of-band on Dec 10 and reported exploited | Separate from NemesIIS: servers patched only for that one are still exposed. Restart required |
+| **Open Artifact** | Open-source project that lets coding agents output editable, commentable slides, designs and dashboards | Comments flow back to the agent via "Send to agent". Setup needs Node.js 22.18+ and a local daemon; sources are secondary |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-16.md">archive/2026-12-16.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-17.md">archive/2026-12-17.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
