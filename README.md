@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-17
+## 🔥 Latest edition — 2026-12-18
 
-> Theme: *Patch the runtimes under your servers — and agents learn to hand back files people can edit*
+> Theme: *Security tooling is the target — a management plane exploited, a pentest tool's licenses pulled — while a new open coding agent ships*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Node.js December security release** | Fixes for 26.x, 24.x and 22.x (v26.15.0, v24.24.0, v22.24.0) | Reported 17 CVEs, incl. an HTTP/2 use-after-free (CVE-2026-143941); EOL lines get no patch. Counts vary by source |
-| **Microsoft IIS CVE-2026-105519** | Critical IIS flaw, patched out-of-band on Dec 10 and reported exploited | Separate from NemesIIS: servers patched only for that one are still exposed. Restart required |
-| **Open Artifact** | Open-source project that lets coding agents output editable, commentable slides, designs and dashboards | Comments flow back to the agent via "Send to agent". Setup needs Node.js 22.18+ and a local daemon; sources are secondary |
+| **Fortinet FortiManager CVE-2026-147577** | Exploited authentication bypass in FortiManager/FortiAnalyzer; fixed in 7.6.9 and 8.0.3 | A management plane controls every firewall under it, and one report describes a rogue admin account left behind. CVSS 9.6 or 9.8 depending on source |
+| **Fortra Cobalt Strike** | All license keys revoked after an "AI-driven" incident; 4.13.1 accepts only new licenses | Standard red-team tool and ransomware staple. Fortra says customer data wasn't affected but hasn't explained the attack |
+| **Sakana Code** | Open coding-agent harness; Rust core and CLI under Apache 2.0 | Another vendor-opened Codex-style agent. Default model is a paid hosted service, repo is labeled experimental, benchmarks are self-reported |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-17.md">archive/2026-12-17.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-18.md">archive/2026-12-18.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
