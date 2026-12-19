@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-18
+## 🔥 Latest edition — 2026-12-19
 
-> Theme: *Security tooling is the target — a management plane exploited, a pentest tool's licenses pulled — while a new open coding agent ships*
+> Theme: *Open weights keep shrinking the price of capability, a routine PHP patch round deserves a look, and a lab publishes a language for verified code*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Fortinet FortiManager CVE-2026-147577** | Exploited authentication bypass in FortiManager/FortiAnalyzer; fixed in 7.6.9 and 8.0.3 | A management plane controls every firewall under it, and one report describes a rogue admin account left behind. CVSS 9.6 or 9.8 depending on source |
-| **Fortra Cobalt Strike** | All license keys revoked after an "AI-driven" incident; 4.13.1 accepts only new licenses | Standard red-team tool and ransomware staple. Fortra says customer data wasn't affected but hasn't explained the attack |
-| **Sakana Code** | Open coding-agent harness; Rust core and CLI under Apache 2.0 | Another vendor-opened Codex-style agent. Default model is a paid hosted service, repo is labeled experimental, benchmarks are self-reported |
+| **Mistral 5 Nano and Flash** | Two open-weight MoE previews: 95B (7B active) and 422B (24B active), modified MIT license | Topped Hacker News on Dec 18 and is priced low. Both are previews; performance claims are Mistral's own |
+| **PHP December security release** | 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 fix a reported 15 CVEs, 5 critical | Lands four weeks after the last round; 8.2 security support ends Dec 31. Critical bugs need non-default setups and no exploitation is reported, but CVE lists differ between write-ups |
+| **Rattle** | Anthropic's Rust-like, dependently typed language aimed at verified programs, Apache-2.0 | Top HN story on Dec 18. README says research preview, unmaintained, not audited, not for production |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-18.md">archive/2026-12-18.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-19.md">archive/2026-12-19.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
