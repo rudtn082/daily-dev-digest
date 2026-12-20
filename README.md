@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-19
+## 🔥 Latest edition — 2026-12-20
 
-> Theme: *Open weights keep shrinking the price of capability, a routine PHP patch round deserves a look, and a lab publishes a language for verified code*
+> Theme: *A max-severity firewall bug that was fixed quietly months ago, an agent harness that bets on less, and open speech recognition keeps climbing*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Mistral 5 Nano and Flash** | Two open-weight MoE previews: 95B (7B active) and 422B (24B active), modified MIT license | Topped Hacker News on Dec 18 and is priced low. Both are previews; performance claims are Mistral's own |
-| **PHP December security release** | 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 fix a reported 15 CVEs, 5 critical | Lands four weeks after the last round; 8.2 security support ends Dec 31. Critical bugs need non-default setups and no exploitation is reported, but CVE lists differ between write-ups |
-| **Rattle** | Anthropic's Rust-like, dependently typed language aimed at verified programs, Apache-2.0 | Top HN story on Dec 18. README says research preview, unmaintained, not audited, not for production |
+| **Cisco ASA/FTD CVE-2026-131524** | CVSS 10.0 heap overflow in the VPN web server, unauthenticated, exploited in the wild | On CISA KEV since Dec 16. Fix reportedly shipped in September without its own advisory, so skipped updates may still be exposed. Check Cisco's advisory for versions |
+| **Freehand** | Microsoft Research's MIT-licensed, alpha agent harness: one `bash` tool, ~200-word prompt, model manages its own context | HN hit on Dec 5; authors report beating first-party harnesses at lower cost. Numbers are theirs, frontier models only, no sandbox, so use a container |
+| **Cohere Transcribe 2.0** | Open-weight speech-to-text, 2B plus a 450M Nano, 14 languages, Apache-2.0 | Reported 4.39% WER, first among open-weight entries on the Open ASR Leaderboard. Benchmarks are Cohere's own; test on your audio |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-19.md">archive/2026-12-19.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-20.md">archive/2026-12-20.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
