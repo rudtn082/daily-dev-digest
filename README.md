@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-20
+## 🔥 Latest edition — 2026-12-21
 
-> Theme: *A max-severity firewall bug that was fixed quietly months ago, an agent harness that bets on less, and open speech recognition keeps climbing*
+> Theme: *Patching doesn't end the incident — two exploited bugs where attackers keep access, and an agent model that keeps getting re-cut*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Cisco ASA/FTD CVE-2026-131524** | CVSS 10.0 heap overflow in the VPN web server, unauthenticated, exploited in the wild | On CISA KEV since Dec 16. Fix reportedly shipped in September without its own advisory, so skipped updates may still be exposed. Check Cisco's advisory for versions |
-| **Freehand** | Microsoft Research's MIT-licensed, alpha agent harness: one `bash` tool, ~200-word prompt, model manages its own context | HN hit on Dec 5; authors report beating first-party harnesses at lower cost. Numbers are theirs, frontier models only, no sandbox, so use a container |
-| **Cohere Transcribe 2.0** | Open-weight speech-to-text, 2B plus a 450M Nano, 14 languages, Apache-2.0 | Reported 4.39% WER, first among open-weight entries on the Open ASR Leaderboard. Benchmarks are Cohere's own; test on your audio |
+| **Fortinet FortiWeb CVE-2026-142383** | CVSS 9.8 path traversal in the WAF; attackers create admin accounts that survive the upgrade | On CISA KEV. Patched Dec 9, so upgrading isn't enough: audit admin accounts. Check Fortinet's advisory for versions |
+| **Veeam Service Provider Console CVE-2026-58073** | Authentication bypass (plus a path traversal, CVE-2026-58072) in the backup-management console, exploited | In the Dec 16 KEV batch of 22. Backup consoles are ransomware staging points. Same batch has a SAP NetWeaver forged-SAML bug. Dates vary by source |
+| **DeepSeek V4.1-Flash-1214** | Dec 14 Flash checkpoint tuned for long computer use and parallel tool calls, same `deepseek-flash` API name | Third Flash snapshot in ~3 months, so the model behind the name keeps moving. Open-weight status is disputed; check the model card |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-20.md">archive/2026-12-20.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-21.md">archive/2026-12-21.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
