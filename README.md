@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-22
+## 🔥 Latest edition — 2026-12-23
 
-> Theme: *The login layer is the target — two exploited authorization bugs, and an open coding model whose best numbers are self-reported*
+> Theme: *Frontier models arrive with an asterisk — API-only, self-reported, or rated "Critical" for cyber risk*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Drupal core JSON:API CVE-2026-154269** | Unauthenticated access-control flaw that exposes restricted data; Drupal says it's exploited | One-off patch for end-of-life Drupal 10. Only sites with JSON:API enabled are affected. Reports differ on KEV status, so check the catalog |
-| **SAP NetWeaver AS ABAP CVE-2026-120017** | Max-severity SAML signature bypass that lets an unauthenticated attacker log in as a privileged user | Scripted exploitation a month after the November patch; on KEV since Dec 16. Fix is SAP Note 3849308, disabling SAML is a stopgap |
-| **Amazon Ergo** | Open-weight 1.1T MoE (55B active) coding model, on Hugging Face and Bedrock | Frontier-scale and self-hostable, but headline benchmarks are Amazon's own and license coverage conflicts. Read the license |
+| **MiniMax M4** | ~3T-class MoE with 1M context; API now, open weights promised | Frontier-scale open release is pending but undated, with no license text yet. Benchmarks are MiniMax's own |
+| **Ai2 MolmoWeb 2** | Open screenshot-only web agents (4B/9B/27B) with weights, data and training code | A fully reproducible web-agent recipe is rare. Headline scores are self-reported and it trails GLM-5.3-Flash on WebTailBench2 |
+| **GPT-6.3 Astra** | OpenAI's follow-up model with native audio/video perception and a persistent mode in Codex and the Responses API | Rated Critical for cyber risk under OpenAI's framework, with stricter default limits. Same API pricing as 6.2; benchmarks are OpenAI's own |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-22.md">archive/2026-12-22.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-23.md">archive/2026-12-23.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
