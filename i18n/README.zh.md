@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-23
+## 今天 — 2026-12-24
 
-前沿模型都带着附加条件:仅限 API、成绩自报,或被评为网络安全风险"Critical"。
+真能自己跑起来的开放权重:31M 语音模型、适配 24GB 显卡的图像编辑器、低成本法律智能体。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **MiniMax M4** | 1M 上下文的约 3T 级 MoE。目前仅提供 API,开放权重只是预告 | 前沿规模的开放发布已在计划中,但日期未定,许可证文本也还没有。基准成绩由 MiniMax 自己公布 |
-| **Ai2 MolmoWeb 2** | 仅凭截图操作的开放网页智能体(4B/9B/27B),公开权重、数据和训练代码 | 可复现的网页智能体方案很少见。主要成绩为自报,在 WebTailBench2 上落后于 GLM-5.3-Flash |
-| **GPT-6.3 Astra** | OpenAI 的后续模型,新增原生音视频感知,以及 Codex 和 Responses API 的持久模式 | 按 OpenAI 框架网络安全风险为 Critical,默认限制更严。API 价格与 6.2 相同,基准成绩由 OpenAI 自己公布 |
+| **Perplexity Hydra 1 Flash** | 基于 GLM-5.3-Flash 的 MIT 许可开放权重法律研究智能体,另有独立的 harness 和 CLI | Vals 上在 Legal Research Bench v2 的开放权重模型中排名第一(55.77%),超过其基座模型。成本数据部分来自 Perplexity 一方 |
+| **Gradium Phonon** | Apache 2.0 的端侧文字转语音(31M 英文模型),支持 Python、浏览器 Wasm 和 Ollama | 这么小的 TTS 无需 API 即可运行。未发现 llama.cpp 后端,速度说法由 Gradium 自己公布 |
+| **Ideogram 4.6 Dev** | 9.3B 的图像生成与编辑开放权重模型,量化版据称可放进 24GB 显卡 | 可自行部署的精细图像编辑。权重需申请访问,年收入超过 100 万美元不得商用 |
 
-<sub>今日来源见 <a href="../archive/2026-12-23.md">archive/2026-12-23.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-24.md">archive/2026-12-24.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---

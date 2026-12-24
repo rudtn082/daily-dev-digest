@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-23
+## 🔥 Latest edition — 2026-12-24
 
-> Theme: *Frontier models arrive with an asterisk — API-only, self-reported, or rated "Critical" for cyber risk*
+> Theme: *Open weights you can actually run — a 31M voice, a 24GB-GPU image editor, a cheap legal agent*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **MiniMax M4** | ~3T-class MoE with 1M context; API now, open weights promised | Frontier-scale open release is pending but undated, with no license text yet. Benchmarks are MiniMax's own |
-| **Ai2 MolmoWeb 2** | Open screenshot-only web agents (4B/9B/27B) with weights, data and training code | A fully reproducible web-agent recipe is rare. Headline scores are self-reported and it trails GLM-5.3-Flash on WebTailBench2 |
-| **GPT-6.3 Astra** | OpenAI's follow-up model with native audio/video perception and a persistent mode in Codex and the Responses API | Rated Critical for cyber risk under OpenAI's framework, with stricter default limits. Same API pricing as 6.2; benchmarks are OpenAI's own |
+| **Perplexity Hydra 1 Flash** | MIT-licensed open-weight legal-research agent built on GLM-5.3-Flash, with a standalone harness and CLI | Vals lists it top among open-weight models on Legal Research Bench v2 (55.77%), ahead of its base model. Cost figures are partly Perplexity-side |
+| **Gradium Phonon** | Apache 2.0 on-device text-to-speech (31M English model) with Python, browser Wasm and Ollama runtimes | TTS this small runs with no API. No llama.cpp backend found; speed claims are Gradium's own |
+| **Ideogram 4.6 Dev** | Open-weight 9.3B image generation and editing model; quantized builds reportedly fit a 24GB GPU | Self-hostable precise image editing. Weights are gated and non-commercial above US$1M revenue |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-23.md">archive/2026-12-23.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-24.md">archive/2026-12-24.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

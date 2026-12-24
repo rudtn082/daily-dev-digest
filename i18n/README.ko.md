@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 오늘 — 2026-12-23
+## 오늘 — 2026-12-24
 
-프런티어 모델에 단서가 붙었다: API 전용, 자체 발표, 혹은 사이버 위험 "Critical" 등급.
+직접 돌릴 수 있는 오픈 웨이트: 31M 음성 모델, 24GB GPU용 이미지 편집기, 저렴한 법률 에이전트.
 
 | 픽 | 뭔데 | 왜 눈에 띄었나 |
 |------|-----------|-----------|
-| **MiniMax M4** | 1M 컨텍스트의 ~3T급 MoE. 지금은 API만, 오픈 웨이트는 예고 단계 | 프런티어급 오픈 공개가 예정돼 있지만 날짜 미정, 라이선스 문구도 아직 없음. 벤치마크는 MiniMax 자체 발표 |
-| **Ai2 MolmoWeb 2** | 스크린샷만 보고 동작하는 오픈 웹 에이전트(4B/9B/27B). 웨이트·데이터·학습 코드 공개 | 재현 가능한 웹 에이전트 레시피는 드묾. 대표 점수는 자체 발표이고 WebTailBench2에서는 GLM-5.3-Flash에 뒤짐 |
-| **GPT-6.3 Astra** | 네이티브 오디오/비디오 인식과 Codex·Responses API의 지속 모드를 더한 OpenAI 후속 모델 | OpenAI 기준 사이버 위험 Critical 등급, 기본 제한 강화. API 가격은 6.2와 동일, 벤치마크는 OpenAI 자체 발표 |
+| **Perplexity Hydra 1 Flash** | GLM-5.3-Flash 기반 MIT 라이선스 오픈 웨이트 법률 리서치 에이전트. 하네스·CLI 별도 공개 | Vals 기준 Legal Research Bench v2 오픈 웨이트 1위(55.77%)로 베이스 모델을 앞섬. 비용 수치는 일부 Perplexity 쪽 발표 |
+| **Gradium Phonon** | Apache 2.0 온디바이스 TTS(31M 영어 모델). Python, 브라우저 Wasm, Ollama 지원 | 이 정도로 작은 TTS가 API 없이 돌아감. llama.cpp 백엔드는 확인 못 함, 속도 주장은 Gradium 자체 발표 |
+| **Ideogram 4.6 Dev** | 9.3B 이미지 생성·편집 오픈 웨이트 모델. 양자화 버전은 24GB GPU에 들어간다고 함 | 정밀한 이미지 편집을 직접 호스팅 가능. 웨이트는 게이트 방식이고 연매출 100만 달러 초과 시 상업 사용 불가 |
 
-<sub>오늘 출처는 <a href="../archive/2026-12-23.md">archive/2026-12-23.md</a>에 있습니다.</sub>
+<sub>오늘 출처는 <a href="../archive/2026-12-24.md">archive/2026-12-24.md</a>에 있습니다.</sub>
 <!-- LATEST:END -->
 
 ---
