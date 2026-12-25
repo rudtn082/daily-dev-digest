@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-24
+## 🔥 Latest edition — 2026-12-25
 
-> Theme: *Open weights you can actually run — a 31M voice, a 24GB-GPU image editor, a cheap legal agent*
+> Theme: *Holiday-week catch-up — two exploited edge/identity bugs and one big open MoE that slipped past earlier editions*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Perplexity Hydra 1 Flash** | MIT-licensed open-weight legal-research agent built on GLM-5.3-Flash, with a standalone harness and CLI | Vals lists it top among open-weight models on Legal Research Bench v2 (55.77%), ahead of its base model. Cost figures are partly Perplexity-side |
-| **Gradium Phonon** | Apache 2.0 on-device text-to-speech (31M English model) with Python, browser Wasm and Ollama runtimes | TTS this small runs with no API. No llama.cpp backend found; speed claims are Gradium's own |
-| **Ideogram 4.6 Dev** | Open-weight 9.3B image generation and editing model; quantized builds reportedly fit a 24GB GPU | Self-hostable precise image editing. Weights are gated and non-commercial above US$1M revenue |
+| **Ping Identity PingAM CVE-2026-133146** | CVSS 9.5 self-service registration flaw; unauthenticated reserved-username registration can grant temporary elevated access | On CISA KEV since Dec 17. Sources disagree on affected versions, so check Ping's advisory SECADV202609 |
+| **Barracuda ESG CVE-2026-151754** | Unauthenticated command injection in the Email Security Gateway web interface, exploited for root and log wiping | Separate from the Nov 2 ESG flaws, so those patches don't cover it. Fix is BNSF-40690 (9.4.0.033) |
+| **Ling 3.2 Flash** | Ant Group's 560B MoE (about 25B active), reportedly MIT-licensed, 1M context | Large open option for long-horizon coding agents. Benchmarks are self-reported; confirm the license on the HF card |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-24.md">archive/2026-12-24.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-25.md">archive/2026-12-25.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---

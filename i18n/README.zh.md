@@ -21,17 +21,17 @@
 ---
 
 <!-- LATEST:START -->
-## 今天 — 2026-12-24
+## 今天 — 2026-12-25
 
-真能自己跑起来的开放权重:31M 语音模型、适配 24GB 显卡的图像编辑器、低成本法律智能体。
+年末一周查漏补缺:两个正被利用的边缘/身份服务器漏洞,外加一个之前几期漏掉的大型开放 MoE。
 
 | 精选 | 是什么 | 为什么上了雷达 |
 |------|-----------|-----------|
-| **Perplexity Hydra 1 Flash** | 基于 GLM-5.3-Flash 的 MIT 许可开放权重法律研究智能体,另有独立的 harness 和 CLI | Vals 上在 Legal Research Bench v2 的开放权重模型中排名第一(55.77%),超过其基座模型。成本数据部分来自 Perplexity 一方 |
-| **Gradium Phonon** | Apache 2.0 的端侧文字转语音(31M 英文模型),支持 Python、浏览器 Wasm 和 Ollama | 这么小的 TTS 无需 API 即可运行。未发现 llama.cpp 后端,速度说法由 Gradium 自己公布 |
-| **Ideogram 4.6 Dev** | 9.3B 的图像生成与编辑开放权重模型,量化版据称可放进 24GB 显卡 | 可自行部署的精细图像编辑。权重需申请访问,年收入超过 100 万美元不得商用 |
+| **Ping Identity PingAM CVE-2026-133146** | CVSS 9.5 的自助注册缺陷,未认证即可注册保留用户名,从而获得临时提权 | 12/17 起列入 CISA KEV。各来源对受影响版本说法不一,请查看 Ping 公告 SECADV202609 |
+| **Barracuda ESG CVE-2026-151754** | Email Security Gateway 网页界面中的未认证命令注入,已被用于获取 root 和清除日志 | 与 11/2 披露的两个 ESG 漏洞无关,那些补丁无法覆盖。修复为 BNSF-40690(9.4.0.033) |
+| **Ling 3.2 Flash** | 蚂蚁集团 560B MoE(激活约 25B),据报道为 MIT 许可,上下文 1M | 面向长程编码智能体的大型开放选择。基准为自报数据,许可请以 HF 页面为准 |
 
-<sub>今日来源见 <a href="../archive/2026-12-24.md">archive/2026-12-24.md</a>。</sub>
+<sub>今日来源见 <a href="../archive/2026-12-25.md">archive/2026-12-25.md</a>。</sub>
 <!-- LATEST:END -->
 
 ---
