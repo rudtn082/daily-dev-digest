@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-25
+## 🔥 Latest edition — 2026-12-26
 
-> Theme: *Holiday-week catch-up — two exploited edge/identity bugs and one big open MoE that slipped past earlier editions*
+> Theme: *Post-holiday sweep — exploited telephony and backup-plugin bugs, plus two small agent-side tools worth a look*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Ping Identity PingAM CVE-2026-133146** | CVSS 9.5 self-service registration flaw; unauthenticated reserved-username registration can grant temporary elevated access | On CISA KEV since Dec 17. Sources disagree on affected versions, so check Ping's advisory SECADV202609 |
-| **Barracuda ESG CVE-2026-151754** | Unauthenticated command injection in the Email Security Gateway web interface, exploited for root and log wiping | Separate from the Nov 2 ESG flaws, so those patches don't cover it. Fix is BNSF-40690 (9.4.0.033) |
-| **Ling 3.2 Flash** | Ant Group's 560B MoE (about 25B active), reportedly MIT-licensed, 1M context | Large open option for long-horizon coding agents. Benchmarks are self-reported; confirm the license on the HF card |
+| **Mitel MiCollab / MiVB SVI + Acronis Backup cPanel plugin** | Ten exploited flaws (8 Mitel, 2 Acronis) added to CISA KEV on Dec 18 | Separate from the five MiCollab bugs added in November, so earlier patches may not cover them. Verify CVE lists in the vendor advisories |
+| **DR Tulu 2** | Ai2's open deep-research agent (reportedly 4B), trained in simulated search environments | Claims to beat prior open deep-research agents at a locally runnable size. Comparison is the authors' own |
+| **Webclaw** | Open-source web-to-markdown/JSON extraction for agents: CLI, MCP server, REST API | Topped AppSumo's dev-tools chart the week of Dec 14. Listed as AGPL-3.0; no independent quality benchmarks found |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-25.md">archive/2026-12-25.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-26.md">archive/2026-12-26.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
