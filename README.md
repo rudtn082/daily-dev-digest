@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-27
+## 🔥 Latest edition — 2026-12-29
 
-> Theme: *Small, practical agent plumbing — a CLI that briefs your coding agent, Google's agent-ops CLI, and a 3B model built for agent work*
+> Theme: *Putting development workflows to the test*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Opener** | MIT-licensed CLI that stores your links, scripts and API calls and prints instructions telling a coding agent how to use them | Posted Dec 25. Fixes the small annoyance of re-explaining your own tooling every session. One-author, brand new |
-| **Google Agents CLI 2.0 alpha** | Open-source CLI for building and deploying agents, plus a "Command Center" frontend for humans | v2.0.0a1 landed Dec 18. Big-cloud agent tooling is moving toward a CLI that agents can drive. Alpha, so APIs may change |
-| **Nanbeige4.3-3B** | Open 3B agent model distilled from a 33B teacher; reported Apache 2.0, 512K context | Open weights around Dec 8, aimed at local agentic use. Benchmark numbers are the vendor's own, not independently verified |
+| **Blood Browser** | Standalone headless browser written in Blood | The Dec 27 launch gives teams another engine to try with existing screenshot and page-extraction tests |
+| **Pipenv 2026.19.0** | Python environment manager with new package verification tools | CI jobs can verify a directory of prebuilt wheels with Pipenv and generate an SBOM |
+| **judge-checker** | Python toolkit for comparing LLM verdicts with human labels | Listed Dec 29. Teams can audit saved verdicts before using a grader's scores in CI |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-27.md">archive/2026-12-27.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-29.md">archive/2026-12-29.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
