@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-29
+## 🔥 Latest edition — 2026-12-30
 
-> Theme: *Putting development workflows to the test*
+> Theme: *Making runtime behavior easier to inspect*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **Blood Browser** | Standalone headless browser written in Blood | The Dec 27 launch gives teams another engine to try with existing screenshot and page-extraction tests |
-| **Pipenv 2026.19.0** | Python environment manager with new package verification tools | CI jobs can verify a directory of prebuilt wheels with Pipenv and generate an SBOM |
-| **judge-checker** | Python toolkit for comparing LLM verdicts with human labels | Listed Dec 29. Teams can audit saved verdicts before using a grader's scores in CI |
+| **FlowHDL** | Graph-based design and verification tool for FPGAs and ASICs | The Dec 29 Show HN post shows how one Python testbench can pinpoint where a circuit model and generated Verilog diverge |
+| **Burnline** | Local profiler for coding-agent sessions | A browser flame graph helps trace token spikes to retries or cache misses in saved logs |
+| **Lusor 0.7.22** | Mobile agent runtime and CLI | The Dec 29 update shows open Android popups in snapshots and keeps short Korean, Chinese, and Japanese labels in extracted text |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-29.md">archive/2026-12-29.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-30.md">archive/2026-12-30.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
