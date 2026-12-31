@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-30
+## 🔥 Latest edition — 2026-12-31
 
-> Theme: *Making runtime behavior easier to inspect*
+> Theme: *Testing assumptions about builds, browsers, and CI*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **FlowHDL** | Graph-based design and verification tool for FPGAs and ASICs | The Dec 29 Show HN post shows how one Python testbench can pinpoint where a circuit model and generated Verilog diverge |
-| **Burnline** | Local profiler for coding-agent sessions | A browser flame graph helps trace token spikes to retries or cache misses in saved logs |
-| **Lusor 0.7.22** | Mobile agent runtime and CLI | The Dec 29 update shows open Android popups in snapshots and keeps short Korean, Chinese, and Japanese labels in extracted text |
+| **gpucc** | Experimental CUDA-based C compiler | Moving compilation to the GPU lets developers test faster local builds where limited optimization is acceptable |
+| **Ladybird Windows alpha** | Native Windows build of an independent browser | The Dec 30 release lets web developers check site compatibility with Ladybird’s engine on Windows x64 |
+| **toil-radar** | CLI that estimates operational toil from Git and GitHub Actions | Reverts and CI reruns help teams prioritize which recurring tasks to investigate for automation |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-30.md">archive/2026-12-30.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-31.md">archive/2026-12-31.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
