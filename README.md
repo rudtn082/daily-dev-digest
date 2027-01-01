@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2026-12-31
+## 🔥 Latest edition — 2027-01-01
 
-> Theme: *Testing assumptions about builds, browsers, and CI*
+> Theme: *Making constraints visible before you ship*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **gpucc** | Experimental CUDA-based C compiler | Moving compilation to the GPU lets developers test faster local builds where limited optimization is acceptable |
-| **Ladybird Windows alpha** | Native Windows build of an independent browser | The Dec 30 release lets web developers check site compatibility with Ladybird’s engine on Windows x64 |
-| **toil-radar** | CLI that estimates operational toil from Git and GitHub Actions | Reverts and CI reruns help teams prioritize which recurring tasks to investigate for automation |
+| **picgrep** | Local image-search CLI with OCR, object filters, and CLIP | Turn folders of QA screenshots into a shortlist by filtering on visible text and layout |
+| **Kanti Tiny** | Compact C99 engine and model for offline English speech | An ESP32-S3 build that bundles the voice and engine gives firmware teams a concrete size and memory budget to test |
+| **Diffkind** | Pull request reviewer for third-party API calls | Flag documented API retirements at the call site and get draft migrations for supported changes |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2026-12-31.md">archive/2026-12-31.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2027-01-01.md">archive/2027-01-01.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
