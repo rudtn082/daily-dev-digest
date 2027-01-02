@@ -23,17 +23,17 @@ go look and decide for yourself.
 ---
 
 <!-- LATEST:START -->
-## 🔥 Latest edition — 2027-01-01
+## 🔥 Latest edition — 2027-01-02
 
-> Theme: *Making constraints visible before you ship*
+> Theme: *What to check before making a change*
 
 | Pick | What it is | Why it's on the radar |
 |------|-----------|-----------------------|
-| **picgrep** | Local image-search CLI with OCR, object filters, and CLIP | Turn folders of QA screenshots into a shortlist by filtering on visible text and layout |
-| **Kanti Tiny** | Compact C99 engine and model for offline English speech | An ESP32-S3 build that bundles the voice and engine gives firmware teams a concrete size and memory budget to test |
-| **Diffkind** | Pull request reviewer for third-party API calls | Flag documented API retirements at the call site and get draft migrations for supported changes |
+| **ahto** | Local index of code and Git history, queryable through SQL or MCP | Check who calls a function and how it has changed before editing it |
+| **Trafficlight** | CLI that audits ingress-nginx annotations for a move to Gateway API | Find which redirects and path rewrites need review before switching controllers |
+| **Vercel Skills CLI 1.13** | Agent skill installer with new checks for Git sources | Set a minimum age or require a verified GitHub signature before installing or updating a skill |
 
-<sub>📎 Sources for this edition are listed in <a href="archive/2027-01-01.md">archive/2027-01-01.md</a>.</sub>
+<sub>📎 Sources for this edition are listed in <a href="archive/2027-01-02.md">archive/2027-01-02.md</a>.</sub>
 <!-- LATEST:END -->
 
 ---
